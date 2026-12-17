@@ -1,0 +1,27 @@
+{
+  "format": "planning-dsh",
+  "version": 1,
+  "data": {
+    "cycle": ["F22", "Nd", "D", "A²", "off", "off", "F20", "N", "16/22", "A", "off", "off"],
+    "prenoms": ["Alice", "Bob"],
+    "dateDebut": "2026-12-30",
+    "titre": "Équipe",
+    "titrePrincipal": "Planning",
+    "premierService": 0,
+    "dateCreation": "17/12/2026",
+    "formuleCustomMode": false,
+    "badges": {"Alice": {"depart": 0, "modifs": {"2026-12-31": "2"}}},
+    "donnees": [
+      {"date": "2026-12-30", "indexService": 0, "service": "F22", "seqService": 0, "badges": {"Alice": 1, "Bob": 2}, "formule": "(depart + seqService) % nbPersonnes + 1"}
+    ],
+    "plage": {"debut": "2026-12-30", "fin": "2026-12-31"},
+    "algo": "(depart + seqService) % nbPersonnes + 1",
+    "equipesMois": [["Alice", "Bob"]],
+    "modifsServices": {},
+    "retours5em": {"D": {"2026-12-30": ["Alice"]}},
+    "compteurs5em": {"D": {"Alice": 1}},
+    "absences": {"Alice": {"2026-12-30": true}},
+    "utiliserFormuleAlternative": {},
+    "formuleSpeciale": {}
+  }
+}
